@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Personal training, nutritional consultation, championship preparation, and recovery zone services by Anna Khodzhaian in Limassol, Cyprus." />
+    <title>Services | Anna Khodzhaian — Personal Trainer Limassol</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        .page-hero {
+            padding: 160px 0 80px;
+            background: var(--bg-dark);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+        .page-hero__bg {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(200,244,0,0.06) 0%, transparent 70%);
+        }
+        .page-hero__label {
+            display: block;
+            font-family: var(--font-display);
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        .page-hero__title {
+            font-family: var(--font-display);
+            font-size: clamp(3.5rem, 8vw, 7rem);
+            font-weight: 900;
+            text-transform: uppercase;
+            line-height: 1;
+            color: var(--text-primary);
+        }
+        .page-hero__sub {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-top: 1.5rem;
+            max-width: 520px;
+        }
+        /* Service detail list inside rows */
+        .service__detail-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            margin: 1.25rem 0 1.75rem;
+        }
+        .service__detail-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        .service__detail-item::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+            flex-shrink: 0;
+        }
+        /* Pricing teaser bar */
+        .pricing-teaser {
+            background: var(--bg-dark);
+            border-top: 1px solid var(--border);
+            padding: 80px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Shared header injected by components.js -->
+    <div id="site-header"></div>
+
+
+    <!-- ══════════════════════════════════════
+         PAGE HERO
+         ══════════════════════════════════════ -->
+    <section class="page-hero">
+        <div class="page-hero__bg"></div>
+        <div class="container" style="position:relative;z-index:1;">
+            <span class="page-hero__label">What I Offer</span>
+            <h1 class="page-hero__title">My<br>Services</h1>
+            <p class="page-hero__sub">
+                Science-backed training and nutrition tailored to your body, goals, and lifestyle.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         SERVICES
+         ══════════════════════════════════════ -->
+    <section class="services section" id="services">
+        <div class="container">
+
+            <!-- Service 1: Personal Trainings -->
+            <div class="service__row scroll-fade-up" id="personal-trainings">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402432/personal_trainings_service_athjxh.png"
+                        alt="Personal Trainings" />
+                </div>
+                <div class="service__content">
+                    <h2 class="service__title">Personal Trainings</h2>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">• Strength Building</li>
+                            <li class="service__point">• Online Coaching</li>
+                            <li class="service__point">• Flexibility Training</li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        Fully customized one-on-one training sessions built around your body, goals, and schedule.
+                        Every programme begins with an in-depth fitness assessment, body composition analysis, and
+                        movement screening. Sessions are structured using proven progressive-overload principles and
+                        updated every 4–6 weeks to ensure continuous progress.
+                    </p>
+                    <div class="service__detail-list">
+                        <div class="service__detail-item">Duration: 60–90 minute sessions</div>
+                        <div class="service__detail-item">Frequency: 2–5 sessions per week</div>
+                        <div class="service__detail-item">Includes: Progress tracking app access</div>
+                        <div class="service__detail-item">Available: In-person (Limassol) &amp; Online</div>
+                    </div>
+                    <button class="btn btn--accent js-open-modal">Book a Session</button>
+                </div>
+            </div>
+
+            <!-- Service 2: Nutritional Consultation -->
+            <div class="service__row scroll-fade-up" id="nutritional-consultation">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402439/nutrition_service_xwdmly.png"
+                        alt="Nutritional Consultation" />
+                </div>
+                <div class="service__content">
+                    <h2 class="service__title">Nutritional Consultation</h2>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">• Muscle Gain</li>
+                            <li class="service__point">• Weight Loss</li>
+                            <li class="service__point">• Balanced Macros</li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        In-depth nutritional consultations analyse your metabolism, dietary habits, and fitness
+                        objectives to build a sustainable, evidence-based eating strategy. No crash diets, no
+                        extreme restrictions — just smart fuelling that supports your training and your life.
+                    </p>
+                    <div class="service__detail-list">
+                        <div class="service__detail-item">Includes: Dietary assessment &amp; body composition analysis</div>
+                        <div class="service__detail-item">Custom macro targets tailored to your goals</div>
+                        <div class="service__detail-item">Personalized meal plan framework</div>
+                        <div class="service__detail-item">Ongoing monthly adjustments based on progress</div>
+                    </div>
+                    <button class="btn btn--accent js-open-modal">Book a Consultation</button>
+                </div>
+            </div>
+
+            <!-- Service 3: Championship Prepare -->
+            <div class="service__row scroll-fade-up" id="championship-prepare">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773495965/champioship_service_photo_xrnd6i.png"
+                        alt="Championship Prepare" />
+                </div>
+                <div class="service__content">
+                    <h2 class="service__title">Championship Prepare</h2>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">• Competition Strategy</li>
+                            <li class="service__point">• Mental Performance</li>
+                            <li class="service__point">• Injury Prevention</li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        Elite-level competition preparation for bodybuilding, powerlifting, or fitness championships.
+                        As a WABBA champion coach, I know exactly what judges look for and how to peak your
+                        physique precisely for competition day — from peak-week protocols to posing practice and
+                        pre-competition mindset coaching.
+                    </p>
+                    <div class="service__detail-list">
+                        <div class="service__detail-item">12–24 week structured preparatory programme</div>
+                        <div class="service__detail-item">Peak-week and water/carb protocol planning</div>
+                        <div class="service__detail-item">Posing coaching (in-person or video feedback)</div>
+                        <div class="service__detail-item">Mental performance and competition-day strategy</div>
+                    </div>
+                    <button class="btn btn--accent js-open-modal">Start Prep</button>
+                </div>
+            </div>
+
+            <!-- Service 4: Recovery Zone -->
+            <div class="service__row scroll-fade-up" id="recovery-zone">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402432/recovery_zone_service_e6x3hn.png"
+                        alt="Recovery Zone" />
+                </div>
+                <div class="service__content">
+                    <h2 class="service__title">Recovery Zone</h2>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">• Injury Rehab</li>
+                            <li class="service__point">• Joint Care</li>
+                            <li class="service__point">• Relaxation Sessions</li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        This programme integrates mobility work, active recovery sessions, foam rolling, stretching
+                        protocols, and sleep optimization guidance. Whether you're recovering from an injury or
+                        simply want to move better and feel less stiff, the Recovery Zone addresses the root
+                        causes of pain and poor performance.
+                    </p>
+                    <div class="service__detail-list">
+                        <div class="service__detail-item">Mobility and joint health assessment</div>
+                        <div class="service__detail-item">Active recovery &amp; corrective exercise programming</div>
+                        <div class="service__detail-item">Foam rolling and myofascial release protocols</div>
+                        <div class="service__detail-item">Sleep optimization and stress management guidance</div>
+                    </div>
+                    <button class="btn btn--accent js-open-modal">Book Recovery Session</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         PRICING TEASER
+         ══════════════════════════════════════ -->
+    <div class="pricing-teaser">
+        <div class="container">
+            <span class="section-label">Ready to commit?</span>
+            <h2 class="section-heading" style="margin-bottom:1.5rem;">View Workout Plans</h2>
+            <p style="color:var(--text-secondary);margin-bottom:2.5rem;max-width:480px;margin-inline:auto;">
+                Package your training and nutrition into a single monthly plan. Starting from $150/mo.
+            </p>
+            <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                <a href="index.html#pricing" class="btn btn--accent">See All Plans</a>
+                <button class="btn btn--outline-ghost js-open-modal">Book Free Consultation</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Shared footer injected by components.js -->
+    <div id="site-footer"></div>
+
+    <script src="components.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

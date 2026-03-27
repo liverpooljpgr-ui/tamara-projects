@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Anna Khodzhaian – Personal Trainer in Limassol, Cyprus. Train Smart, Stay Safe. Book a session today." />
+    <title>Anna Khodzhaian | Personal Trainer — Limassol, Cyprus</title>
+
+    <!-- Google Fonts: Big Shoulders Display + (Arial is system font, no import needed) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+
+    <!-- ══════════════════════════════════════
+         [1] STICKY NAVIGATION
+         ══════════════════════════════════════ -->
+    <!-- Shared header (nav + booking modal) injected by components.js -->
+    <div id="site-header"></div>
+
+
+    <!-- ══════════════════════════════════════
+         [2] HERO SECTION
+         ══════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <!-- Google Drive direct embed: hero image -->
+            <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402441/hero_vb2wm8.png"
+                alt="Anna Khodzhaian — Personal Trainer" class="hero__img">
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content">
+            <h1 class="hero__headline animate-up">Personal Trainer</h1>
+            <p class="hero__champion animate-up animate-up--delay1">
+                WABBA Ukraine Champion &nbsp;ㆍ&nbsp; IFBB Certified &nbsp;ㆍ&nbsp; 15 Years in Sport
+            </p>
+            <p class="hero__subline animate-up animate-up--delay2">
+                Individual programmes built around your goals, schedule, and lifestyle.
+            </p>
+            <div class="hero__buttons animate-fade">
+                <button class="btn btn--accent js-open-modal">Get a Free Session</button>
+                <a href="#pricing" class="btn btn--outline-ghost view-plans-width">View Plans</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [3] ABOUT SECTION
+         ══════════════════════════════════════ -->
+    <section class="about section--alt" id="about">
+        <div class="container">
+            <div class="about__grid">
+
+                <!-- Left: text -->
+                <div class="about__text scroll-slide-left">
+                    <span class="section-label">About Me</span>
+                    <h2 class="section-heading">Anna<br />Khodzhaian</h2>
+                    <p class="about__bio">
+                        With over a decade of experience in elite athletic training, I specialize in crafting
+                        personalized fitness journeys that push limits while keeping your body safe. Based at the
+                        Limassol Sporting
+                        Center in Cyprus, I've helped hundreds of clients transform their bodies and mindsets.
+                    </p>
+                    <p class="about__bio">
+                        My philosophy is simple: train smart, stay consistent, and results will follow. Whether
+                        you're a beginner or competing at a national level, I tailor every program to your unique goals,
+                        physiology,
+                        and lifestyle.
+                    </p>
+                    <a href="#contact" class="btn btn--accent" style="margin-top:2rem;">Read More</a>
+                </div>
+
+                <!-- Right: portrait -->
+                <div class="about__photo scroll-slide-right">
+                    <div class="about__photo-wrapper">
+                        <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402432/about_me_photo_pjuzsp.jpg"
+                            alt="Anna Khodzhaian – Personal Trainer portrait" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [4] STATS ROW
+         ══════════════════════════════════════ -->
+    <section class="stats section--dark" id="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Happy smiling face"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402433/happy_clients_rpy5sx.svg">
+                    </span>
+                    <span class="stats__number" data-target="240" data-suffix="+">0</span>
+                    <span class="stats__label">Happy Clients</span>
+                </div>
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Healthy fruit icon"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402435/meal_programs_uoqh9d.svg">
+                    </span>
+                    <span class="stats__number" data-target="400" data-suffix="+">0</span>
+                    <span class="stats__label">Meal Programs</span>
+                </div>
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Sand clocks icon"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402424/experience_iw7bbl.svg">
+                    </span>
+                    <span class="stats__number" data-target="2025" data-suffix="">0</span>
+                    <span class="stats__label">Training Since</span>
+                </div>
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Professor icon"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402424/certificates_eca8li.svg">
+                    </span>
+                    <span class="stats__number" data-target="3" data-suffix="">0</span>
+                    <span class="stats__label">Pro Certifications</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [5] SERVICES SECTION
+         ══════════════════════════════════════ -->
+    <section class="services section" id="services">
+        <div class="container">
+            <span class="section-label scroll-fade">My Services</span>
+            <h2 class="section-heading scroll-fade">What I Offer</h2>
+
+            <!-- Service 1: Personal Trainings -->
+            <div class="service__row scroll-fade-up" id="personal-trainings" title="Click for details">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402432/personal_trainings_service_athjxh.png"
+                        alt="Personal Trainings" />
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title">Personal Trainings</h3>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">
+                                • Strength Building
+                            </li>
+                            <li class="service__point">
+                                • Online Coaching
+                            </li>
+                            <li class="service__point">
+                                • Flexibility Training
+                            </li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        Fully customized one-on-one training sessions built around your body, goals, and
+                        schedule.
+                    </p>
+                    <button class="btn btn--outline-ghost">View Details</button>
+                </div>
+            </div>
+
+            <!-- Service 2: Nutritional Consultation -->
+            <div class="service__row scroll-fade-up" id="nutritional-consultation" title="Click for details">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402439/nutrition_service_xwdmly.png"
+                        alt="Nutritional Consultation" />
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title">Nutritional Consultation</h3>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">
+                                • Muscle Gain
+                            </li>
+                            <li class="service__point">
+                                • Weight Loss
+                            </li>
+                            <li class="service__point">
+                                • Balanced Macros
+                            </li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        In-depth nutritional consultations analyze your  metabolism, dietary habits, and fitness objectives.
+                    </p>
+                    <button class="btn btn--outline-ghost">View Details</button>
+                </div>
+            </div>
+
+            <!-- Service 3: Championship Prepare -->
+            <div class="service__row scroll-fade-up" id="championship-prepare" title="Click for details">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773495965/champioship_service_photo_xrnd6i.png"
+                        alt="Championship Prepare" />
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title">Championship Prepare</h3>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">
+                                • Competition Strategy
+                            </li>
+                            <li class="service__point">
+                                • Mental Performance
+                            </li>
+                            <li class="service__point">
+                                • Injury Prevention
+                            </li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        Elite-level competition preparation for bodybuilding, powerlifting, or fitness
+                        championships.
+                    </p>
+                    <button class="btn btn--outline-ghost">View Details</button>
+                </div>
+            </div>
+
+            <!-- Service 4: Recovery Zone -->
+            <div class="service__row scroll-fade-up" id="recovery-zone" title="Click for details">
+                <div class="service__image">
+                    <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402432/recovery_zone_service_e6x3hn.png"
+                        alt="Recovery Zone" />
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title">Recovery Zone</h3>
+                    <div class="service__details">
+                        <ul>
+                            <li class="service__point">
+                                • Injury Rehab
+                            </li>
+                            <li class="service__point">
+                                • Joint Care
+                            </li>
+                            <li class="service__point">
+                                • Relaxation Sessions
+                            </li>
+                        </ul>
+                    </div>
+                    <p class="service__text">
+                        This program integrates mobility work, active recovery sessions, foam rolling, stretching protocols, and sleep optimization guidance.
+                    </p>
+                    <button class="btn btn--outline-ghost">View Details</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [6] MARQUEE TICKER STRIP
+         ══════════════════════════════════════ -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+            <span class="marquee__text">
+                READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET
+                STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED?
+                ⚡
+            </span>
+            <span class="marquee__text" aria-hidden="true">
+                READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET
+                STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED? ⚡ READY TO GET STARTED?
+                ⚡ READY
+                TO GET STARTED? ⚡
+            </span>
+        </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════
+         [7] PRICING SECTION
+         ══════════════════════════════════════ -->
+    <section class="pricing section--alt" id="pricing">
+        <div class="container">
+            <span class="section-label scroll-fade">Packaged Plans</span>
+            <h2 class="section-heading scroll-fade">Choose Your Plan</h2>
+            <div class="pricing__grid">
+
+                <!-- Plan 1: Optimal GYM -->
+                <div class="pricing__card scroll-scale" id="optimal-gym">
+                    <div class="pricing__card-header">
+                        <h3 class="pricing__plan-name">Optimal Gym</h3>
+                        <div class="pricing__price">
+                            <span class="pricing__currency">$</span>200<span class="pricing__period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing__features">
+                        <li>8 personal sessions/month</li>
+                        <li>Gym access (all hours)</li>
+                        <li>Progress tracking app</li>
+                        <li>Bi-weekly check-ins</li>
+                        <li>Basic nutrition guide</li>
+                        <li>Community group access</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--outline-ghost pricing__btn">Learn More</a>
+                </div>
+
+                <!-- Plan 2: Ultimate GYM (featured) -->
+                <div class="pricing__card pricing__card--featured scroll-scale" id="ultimate-gym">
+                    <div class="pricing__badge">Most Popular</div>
+                    <div class="pricing__card-header">
+                        <h3 class="pricing__plan-name">Ultimate Gym</h3>
+                        <div class="pricing__price">
+                            <span class="pricing__currency">$</span>450<span class="pricing__period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing__features">
+                        <li>Unlimited personal sessions</li>
+                        <li>Priority booking</li>
+                        <li>Full nutrition consultation</li>
+                        <li>Championship prep coaching</li>
+                        <li>Recovery zone access</li>
+                        <li>24/7 WhatsApp support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--accent pricing__btn">Learn More</a>
+                </div>
+
+                <!-- Plan 3: Nutrition+ -->
+                <div class="pricing__card scroll-scale" id="nutrition-plus">
+                    <div class="pricing__card-header">
+                        <h3 class="pricing__plan-name">Nutrition +</h3>
+                        <div class="pricing__price">
+                            <span class="pricing__currency">$</span>150<span class="pricing__period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing__features">
+                        <li>4 nutrition sessions/month</li>
+                        <li>Custom meal planning</li>
+                        <li>Supplement guidance</li>
+                        <li>Body composition tracking</li>
+                        <li>Recipe database access</li>
+                        <li>Monthly progress report</li>
+                    </ul>
+                    <a href="#contact" class="btn btn--outline-ghost pricing__btn">Learn More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [8] FACILITY GALLERY
+         ══════════════════════════════════════ -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="gallery__grid scroll-fade-up">
+                <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773575948/Gemini_Generated_Image_f3s1lff3s1lff3s1_wwk6jg.png"
+                    alt="Limassol Sporting Center" class="gallery__main" />
+                <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773576197/Gemini_Generated_Image_atf0xaatf0xaatf0_p2y1oc.png"
+                    alt="Training facility" />
+                <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402427/gym2_xbn9n3.jpg"
+                    alt="Gym equipment" />
+                <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402436/gym1_x3ry0f.png"
+                    alt="Training area" />
+                <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402435/gym3_q42ie0.png"
+                    alt="Weight room" />
+            </div>
+            <div class="gallery__footer scroll-fade-up">
+                <h2 class="gallery__name">Limassol Sporting Center</h2>
+                <p class="gallery__address">Cyprus, Limassol, 145 Gladstonos Street</p>
+                <button class="btn btn--outline-ghost js-open-schedule-modal">Ask for my schedule</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [9] TEAM SECTION
+         ══════════════════════════════════════ -->
+
+    <section class="team section--alt" id="team">
+        <div class="container">
+            <span class="section-label scroll-fade">Success stories</span>
+            <h2 class="section-heading scroll-fade">Meet My Clients</h2>
+        </div>
+
+        <div class="slider-wrapper">
+            <div class="slider-track" id="sliderTrack">
+                <div class="team__card" data-index="0">
+                    <div class="team__photo">
+                        <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773577360/BEFORE_5_zjqkm8.png"
+                            alt="Samantha before and after 9 months training" />
+                    </div>
+                    <div class="team__info">
+                        <div class="team__badge">9 months</div>
+                        <h3 class="team__name">Elena's Result</h3>
+                        <span class="team__title">Marketing Manager</span>
+                        <div class="team__divider"></div>
+                        <p class="team__bio">
+                            When Elena started her fitness journey, more than just weight loss — she wanted to feel
+                            strong an
+                            d confident in her body again.
+                        </p>
+                        <p class="team__bio">
+                            She committed to a 16-week program that combined 4 strength workouts per week with a
+                            personalized nutrition plan. In the first 6 weeks, she began noticing real changes:
+                            her energy improved, her clothes fit differently, and she had already lost 6 kg.
+                        </p>
+                        <p class="team__bio">
+                            By the end of the 16 weeks, Elena had lost 12 kg of body fat, reduced her waist by 9 cm,
+                            and gained 3 kg of lean muscle.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="team__card" data-index="1">
+                    <div class="team__photo">
+                        <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773577359/BEFORE_6_ffpzcm.png"
+                            alt="Gein before and after 4 months training" />
+                    </div>
+                    <div class="team__info">
+                        <div class="team__badge">4 months</div>
+                        <h3 class="team__name">Natalia's Result</h3>
+                        <span class="team__title">School Teacher</span>
+                        <div class="team__divider"></div>
+                        <p class="team__bio">
+                            Despite years of gym experience, Natalia felt completely stuck.
+                            Her strength had plateaued, and no matter how often she trained, the results stayed the
+                            same.
+                        </p>
+                        <p class="team__bio">
+                            After starting a focused 4-month training program, her workouts were restructured with
+                            progressive
+                            overload, proper recovery, and a clear strength plan.
+                            Within the first 6 weeks, she began to feel stronger and more confident under the bar.
+                        </p>
+                        <p class="team__bio">
+                            By the end of the 4 months, Natalia had gained 3 kg of lean muscle and more than doubled her
+                            squat strength, progressing from 45 kg to 85 kg.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="team__card" data-index="2">
+                    <div class="team__photo">
+                        <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773577356/BEFORE_4_zcvahh.png"
+                            alt="John before and after 5 months training" />
+                    </div>
+                    <div class="team__info">
+                        <div class="team__badge">5 months</div>
+                        <h3 class="team__name">John's Result</h3>
+                        <span class="team__title">Football Coach</span>
+                        <div class="team__divider"></div>
+                        <p class="team__bio">
+                            John started his journey at 102 kg, feeling constantly tired and out of breath even during
+                            simple daily tasks.
+                            He began training 3 times per week and followed a structured nutrition plan.
+                            <p />
+                        <p class="team__bio">
+                            In the first 4 weeks, he lost 5 kg, improved his sleep, and noticed his energy levels
+                            rising.
+                            Instead of extreme dieting, the focus was on consistent workouts, balanced meals, and
+                            building habits he could maintain long-term.
+                            <p />
+                        <p class="team__bio">
+                            After 5 months, Mark reached 82 kg, losing a total of 20 kg and reducing his body fat by
+                            12%.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="team__card" data-index="3">
+                    <div class="team__photo">
+                        <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773577355/BEFORE_3_bah8zo.png"
+                            alt="Mark before and after 7 months recovery" />
+                    </div>
+                    <div class="team__info">
+                        <div class="team__badge">7 months</div>
+                        <h3 class="team__name">Mark's Recovery</h3>
+                        <span class="team__title">WABBA Athlete</span>
+                        <div class="team__divider"></div>
+                        <p class="team__bio">
+                            After a serious accident, Mark lost much of his strength and muscle, and even simple
+                            movements felt
+                            difficult. When he started her recovery training, his goal was not just to return to the gym
+                            but
+                            to rebuild his body safely.
+                            <p />
+                        <p class="team__bio">
+                            With 3 carefully programmed workouts per week and a structured recovery and nutrition plan,
+                            he slowly began restoring his strength.
+                            <p />
+                        <p class="team__bio">
+                            After 6 months of consistent training, Mark had regained 5 kg of muscle and returned to
+                            serious strength training.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="slider-controls">
+            <button class="slider-btn" id="prevBtn" aria-label="Previous slide">&#8592;</button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn" id="nextBtn" aria-label="Next slide">&#8594;</button>
+        </div>
+
+    </section>
+
+
+
+    <!-- ══════════════════════════════════════
+         [10] FAQ ACCORDION
+         ══════════════════════════════════════ -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <span class="section-label scroll-fade">Train Smart, Stay Safe</span>
+            <h2 class="section-heading scroll-fade">Questions & Answers</h2>
+            <div class="faq__grid">
+                <div class="faq__item scroll-fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        What equipment do I need to start?
+                        <span class="faq__arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            For most beginner programs, you only need comfortable workout clothing and a good pair of
+                            training shoes.
+                            I'll walk you through any equipment needed for your specific program during your first
+                            consultation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item scroll-fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        How often should I train each week?
+                        <span class="faq__arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            Most clients see optimal results training 3–5 times per week. Your ideal frequency depends
+                            on your
+                            current fitness level, recovery capacity, and goals. We'll establish the right rhythm during
+                            your initial
+                            assessment.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item scroll-fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        Can I combine strength and cardio training?
+                        <span class="faq__arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            Absolutely! Most well-rounded programs include both. The key is proper sequencing and
+                            recovery planning
+                            so each modality enhances the other rather than creating interference. I design hybrid
+                            programs
+                            frequently.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item scroll-fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        What is included in the nutrition consultation?
+                        <span class="faq__arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            Consultations include a full dietary assessment, body composition analysis, personalized
+                            macro targets, a
+                            custom meal plan framework, supplement recommendations, and ongoing adjustments based on
+                            your progress
+                            data.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item scroll-fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        How do I schedule my sessions?
+                        <span class="faq__arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            After booking your membership, you'll receive access to my online scheduling portal where
+                            you can book,
+                            reschedule, or cancel sessions 24 hours in advance. Ultimate Gym members also get WhatsApp
+                            coordination.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item scroll-fade-up">
+                    <button class="faq__question" aria-expanded="false">
+                        Do you offer online training programs?
+                        <span class="faq__arrow" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>
+                            Yes! I offer comprehensive online coaching with video-guided workouts, weekly check-ins via
+                            video call,
+                            form feedback through video submission, and a fully digital nutrition and progress tracking
+                            system.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [11] CONTACT FORM
+         ══════════════════════════════════════ -->
+    <section class="contact section--alt" id="contact">
+        <div class="container">
+            <span class="section-label scroll-fade">Contact Me</span>
+            <h2 class="section-heading scroll-fade">Start Your Journey</h2>
+            <div class="contact__grid">
+
+                <!-- Left: Info -->
+                <div class="contact__info scroll-slide-left">
+                    <div class="contact__info-item">
+                        <span class="contact__icon">📍</span>
+                        <div>
+                            <strong>Address</strong>
+                            <p>145 Gladstonos Street, Limassol, Cyprus</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <span class="contact__icon">📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>+357 25 000 000</p>
+                        </div>
+                    </div>
+                    <div class="contact__info-item">
+                        <span class="contact__icon">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>anna@khodzhaian.com</p>
+                        </div>
+                    </div>
+                    <div class="contact__socials">
+                        <a href="#" class="contact__social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="contact__social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="contact__social-link" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <form class="contact__form scroll-slide-right" id="contactForm" novalidate>
+                    <div class="form__group">
+                        <label class="form__label" for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form__input" placeholder="Your full name"
+                            required />
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form__input" placeholder="+357 25 000 000" />
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form__input" placeholder="you@email.com"
+                            required />
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label" for="message">Message</label>
+                        <textarea id="message" name="message" class="form__input form__textarea"
+                            placeholder="Tell me about your goals..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--accent contact__submit">Send Message</button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         [13] SCHEDULE MODAL (index-only)
+         ══════════════════════════════════════ -->
+    <!-- Contact modal lives in shared header.html -->
+    <div class="modal-overlay" id="contactModal" style="display:none"><!-- placeholder, injected via header --></div>
+
+    <div class="modal-overlay" id="scheduleModal">
+        <div class="modal">
+            <button class="modal__close" id="closeModalBtn" aria-label="Close Modal">&times;</button>
+            <h2 class="section-heading" style="font-size: 2.5rem; margin-bottom: 1.5rem; text-transform: uppercase;">
+                Book Session</h2>
+            <form class="contact__form" id="contactModalForm" action="https://formsubmit.co/liverpool.jpgr@gmail.com"
+                method="POST">
+                <!-- Disable Captcha for a seamless experience -->
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="form__group">
+                    <label class="form__label" for="modal-name">Full Name <span
+                            style="color:var(--accent)">*</span></label>
+                    <input type="text" id="modal-name" name="name" class="form__input" placeholder="Your full name"
+                        required />
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="modal-phone">Phone Number <span
+                            style="color:var(--accent)">*</span></label>
+                    <input type="tel" id="modal-phone" name="phone" class="form__input" placeholder="+357 25 000 000"
+                        required />
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="modal-email">Email Address (Optional)</label>
+                    <input type="email" id="modal-email" name="email" class="form__input" placeholder="you@email.com" />
+                </div>
+                <div class="form__group" style="margin-bottom: 0.5rem;">
+                    <label class="form__label" for="modal-message">Message (Optional)</label>
+                    <textarea id="modal-message" name="message" class="form__input form__textarea"
+                        placeholder="Tell me about your goals..." rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn--accent contact__submit" style="width: 100%;">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="scheduleModal">
+        <div class="modal">
+            <button class="modal__close" id="scheduleCloseModalBtn" aria-label="Close Modal">&times;</button>
+            <h2 class="section-heading" style="font-size: 2.5rem; margin-bottom: 1.5rem; text-transform: uppercase;">
+                Trainer Schedule</h2>
+            <form class="contact__form" id="scheduleModalForm" action="https://formsubmit.co/liverpool.jpgr@gmail.com"
+                method="POST">
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="form__group">
+                    <label class="form__label" for="sched-name">Full Name <span
+                            style="color:var(--accent)">*</span></label>
+                    <input type="text" id="sched-name" name="name" class="form__input" placeholder="Your full name"
+                        required />
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="sched-phone">Phone Number <span
+                            style="color:var(--accent)">*</span></label>
+                    <input type="tel" id="sched-phone" name="phone" class="form__input" placeholder="+357 25 000 000"
+                        required />
+                </div>
+                <div class="form__group">
+                    <label class="form__label" for="sched-email">Email Address (Optional)</label>
+                    <input type="email" id="sched-email" name="email" class="form__input" placeholder="you@email.com" />
+                </div>
+                <div class="form__group" style="margin-bottom: 0.5rem;">
+                    <label class="form__label" for="sched-message">Message <span
+                            style="color:var(--accent)">*</span></label>
+                    <textarea id="sched-message" name="message" class="form__input form__textarea" required
+                        rows="4">Hello, please send me your work schedule for the next week</textarea>
+                </div>
+                <button type="submit" class="btn btn--accent contact__submit" style="width: 100%;">Request
+                    Schedule</button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- Shared footer injected by components.js -->
+    <div id="site-footer"></div>
+
+    <script src="components.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
+

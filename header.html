@@ -1,0 +1,97 @@
+<!-- ══════════════════════════════════════
+     SHARED HEADER — loaded via components.js
+     ══════════════════════════════════════ -->
+<nav class="nav" id="nav">
+    <div class="nav__container">
+
+        <!-- Logo -->
+        <a href="index.html" class="nav__logo">AK</a>
+
+        <!-- Desktop nav links -->
+        <ul class="nav__links" id="navLinks">
+
+            <li><a href="index.html" class="nav__link" data-page="home">Home</a></li>
+
+            <li><a href="about.html" class="nav__link" data-page="about">About Me</a></li>
+
+            <!-- Services with dropdown -->
+            <li class="nav__item--has-dropdown" id="servicesItem">
+                <a class="nav__link nav__link--trigger">
+                    Services
+                    <span class="nav__arrow" aria-hidden="true"></span>
+                </a>
+                <div class="nav__dropdown" id="servicesDropdown">
+                    <a href="services.html#personal-trainings" class="nav__dropdown-item">Personal Trainings</a>
+                    <a href="services.html#nutritional-consultation" class="nav__dropdown-item">Nutritional Consultation</a>
+                    <a href="services.html#championship-prepare" class="nav__dropdown-item">Championship Prepare</a>
+                    <a href="services.html#recovery-zone" class="nav__dropdown-item">Recovery Zone</a>
+                </div>
+            </li>
+
+            <!-- Workout Plans with dropdown -->
+            <li class="nav__item--has-dropdown" id="plansItem">
+                <a class="nav__link nav__link--trigger">
+                    Workout Plans
+                    <span class="nav__arrow" aria-hidden="true"></span>
+                </a>
+                <div class="nav__dropdown" id="plansDropdown">
+                    <a href="index.html#optimal-gym" class="nav__dropdown-item">Optimal GYM</a>
+                    <a href="index.html#ultimate-gym" class="nav__dropdown-item">Ultimate GYM</a>
+                    <a href="index.html#nutrition-plus" class="nav__dropdown-item">Nutrition PLUS</a>
+                </div>
+            </li>
+
+            <li><a href="contact.html" class="nav__link" data-page="contact">Contacts</a></li>
+
+        </ul>
+
+        <div class="contact__info-item">
+            +357 25 000 000
+        </div>
+
+        <!-- CTA -->
+        <button class="btn btn--outline-accent nav__cta js-open-modal" id="openModalBtn">Book Consultation</button>
+
+        <!-- Hamburger -->
+        <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+    </div>
+</nav>
+
+<!-- Contact Modal (available on every page via shared header) -->
+<div class="modal-overlay" id="contactModal">
+    <div class="modal">
+        <button class="modal__close" id="closeModalBtn" aria-label="Close Modal">&times;</button>
+        <h2 class="section-heading" style="font-size: 2.5rem; margin-bottom: 1.5rem; text-transform: uppercase;">
+            Book Session</h2>
+        <form class="contact__form" id="contactModalForm" action="https://formsubmit.co/liverpool.jpgr@gmail.com"
+            method="POST">
+            <input type="hidden" name="_captcha" value="false">
+
+            <div class="form__group">
+                <label class="form__label" for="modal-name">Full Name <span
+                        style="color:var(--accent)">*</span></label>
+                <input type="text" id="modal-name" name="name" class="form__input" placeholder="Your full name"
+                    required />
+            </div>
+            <div class="form__group">
+                <label class="form__label" for="modal-phone">Phone Number <span
+                        style="color:var(--accent)">*</span></label>
+                <input type="tel" id="modal-phone" name="phone" class="form__input" placeholder="+357 25 000 000"
+                    required />
+            </div>
+            <div class="form__group">
+                <label class="form__label" for="modal-email">Email Address (Optional)</label>
+                <input type="email" id="modal-email" name="email" class="form__input" placeholder="you@email.com" />
+            </div>
+            <div class="form__group" style="margin-bottom: 0.5rem;">
+                <label class="form__label" for="modal-message">Message (Optional)</label>
+                <textarea id="modal-message" name="message" class="form__input form__textarea"
+                    placeholder="Tell me about your goals..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--accent contact__submit" style="width: 100%;">Send Request</button>
+        </form>
+    </div>
+</div>

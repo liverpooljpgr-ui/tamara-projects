@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="About Anna Khodzhaian — WABBA Ukraine Champion, IFBB Certified personal trainer based in Limassol, Cyprus. 15 years in sport." />
+    <title>About | Anna Khodzhaian — Personal Trainer Limassol</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* ── Page-specific: about hero banner ── */
+        .page-hero {
+            padding: 160px 0 80px;
+            background: var(--bg-dark);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+        .page-hero__bg {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 70% 50%, rgba(200,244,0,0.06) 0%, transparent 70%);
+        }
+        .page-hero__label {
+            display: block;
+            font-family: var(--font-display);
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+        .page-hero__title {
+            font-family: var(--font-display);
+            font-size: clamp(3.5rem, 8vw, 7rem);
+            font-weight: 900;
+            text-transform: uppercase;
+            line-height: 1;
+            color: var(--text-primary);
+        }
+        .page-hero__sub {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-top: 1.5rem;
+            max-width: 520px;
+        }
+        /* ── Timeline ── */
+        .timeline {
+            padding: 100px 0;
+            background: var(--bg-dark);
+        }
+        .timeline__list {
+            position: relative;
+            padding-left: 2rem;
+        }
+        .timeline__list::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--accent), transparent);
+        }
+        .timeline__item {
+            position: relative;
+            padding: 0 0 3rem 2rem;
+        }
+        .timeline__item::before {
+            content: '';
+            position: absolute;
+            left: -5px;
+            top: 6px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 12px rgba(200,244,0,0.5);
+        }
+        .timeline__year {
+            font-family: var(--font-display);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 0.4rem;
+        }
+        .timeline__title {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--text-primary);
+            margin-bottom: 0.4rem;
+        }
+        .timeline__desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        /* ── Achievements ── */
+        .achievements {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 4rem;
+        }
+        .achievement__card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 2rem;
+            text-align: center;
+            transition: border-color 0.3s;
+        }
+        .achievement__card:hover { border-color: var(--accent); }
+        .achievement__icon { font-size: 2.5rem; margin-bottom: 1rem; }
+        .achievement__title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--accent);
+            letter-spacing: 1px;
+        }
+        .achievement__desc {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-top: 0.5rem;
+            line-height: 1.6;
+        }
+        @media (max-width: 768px) {
+            .achievements { grid-template-columns: 1fr; }
+            .timeline__list { padding-left: 1.5rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Shared header injected by components.js -->
+    <div id="site-header"></div>
+
+
+    <!-- ══════════════════════════════════════
+         PAGE HERO
+         ══════════════════════════════════════ -->
+    <section class="page-hero">
+        <div class="page-hero__bg"></div>
+        <div class="container" style="position:relative;z-index:1;">
+            <span class="page-hero__label">Personal Trainer</span>
+            <h1 class="page-hero__title">Anna<br>Khodzhaian</h1>
+            <p class="page-hero__sub">
+                WABBA Ukraine Champion &nbsp;ㆍ&nbsp; IFBB Certified &nbsp;ㆍ&nbsp; 15 Years in Sport
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         ABOUT BIO
+         ══════════════════════════════════════ -->
+    <section class="about section--alt" id="about">
+        <div class="container">
+            <div class="about__grid">
+
+                <div class="about__text scroll-slide-left">
+                    <span class="section-label">My Story</span>
+                    <h2 class="section-heading">From Athlete<br>to Coach</h2>
+                    <p class="about__bio">
+                        With over a decade of experience in elite athletic training, I specialize in crafting
+                        personalized fitness journeys that push limits while keeping your body safe. Based at the
+                        Limassol Sporting Center in Cyprus, I've helped hundreds of clients transform their bodies
+                        and mindsets.
+                    </p>
+                    <p class="about__bio">
+                        My philosophy is simple: train smart, stay consistent, and results will follow. Whether
+                        you're a beginner or competing at a national level, I tailor every program to your unique
+                        goals, physiology, and lifestyle.
+                    </p>
+                    <p class="about__bio">
+                        After winning the WABBA Ukraine Championship and earning my IFBB certification, I moved to
+                        Limassol to build a world-class coaching practice — combining elite sport science with a
+                        warm, human approach.
+                    </p>
+                    <button class="btn btn--accent js-open-modal" style="margin-top:2rem;">Book a Session</button>
+                </div>
+
+                <div class="about__photo scroll-slide-right">
+                    <div class="about__photo-wrapper">
+                        <img src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402432/about_me_photo_pjuzsp.jpg"
+                            alt="Anna Khodzhaian – Personal Trainer portrait" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         STATS ROW
+         ══════════════════════════════════════ -->
+    <section class="stats section--dark" id="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Happy smiling face"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402433/happy_clients_rpy5sx.svg">
+                    </span>
+                    <span class="stats__number" data-target="240" data-suffix="+">0</span>
+                    <span class="stats__label">Happy Clients</span>
+                </div>
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Healthy fruit icon"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402435/meal_programs_uoqh9d.svg">
+                    </span>
+                    <span class="stats__number" data-target="400" data-suffix="+">0</span>
+                    <span class="stats__label">Meal Programs</span>
+                </div>
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Sand clocks icon"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402424/experience_iw7bbl.svg">
+                    </span>
+                    <span class="stats__number" data-target="15" data-suffix="+">0</span>
+                    <span class="stats__label">Years in Sport</span>
+                </div>
+                <div class="stats__item">
+                    <span class="stats__icon">
+                        <img alt="Professor icon"
+                            src="https://res.cloudinary.com/ddjf40fxt/image/upload/v1773402424/certificates_eca8li.svg">
+                    </span>
+                    <span class="stats__number" data-target="3" data-suffix="">0</span>
+                    <span class="stats__label">Pro Certifications</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         ACHIEVEMENTS
+         ══════════════════════════════════════ -->
+    <section class="section--alt" id="achievements">
+        <div class="container">
+            <span class="section-label scroll-fade">Career Highlights</span>
+            <h2 class="section-heading scroll-fade">Championships<br>&amp; Certifications</h2>
+
+            <div class="achievements">
+                <div class="achievement__card scroll-fade-up">
+                    <div class="achievement__icon">🥇</div>
+                    <div class="achievement__title">WABBA Ukraine Champion</div>
+                    <p class="achievement__desc">
+                        First place in the Women's Fitness category at the WABBA Ukraine National Championship.
+                    </p>
+                </div>
+                <div class="achievement__card scroll-fade-up">
+                    <div class="achievement__icon">📋</div>
+                    <div class="achievement__title">IFBB Certified Coach</div>
+                    <p class="achievement__desc">
+                        Internationally certified by the International Federation of Bodybuilding and Fitness.
+                    </p>
+                </div>
+                <div class="achievement__card scroll-fade-up">
+                    <div class="achievement__icon">🏋️</div>
+                    <div class="achievement__title">Sports Nutrition Specialist</div>
+                    <p class="achievement__desc">
+                        Certified nutritional consultant specializing in sports performance and body composition.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         TIMELINE
+         ══════════════════════════════════════ -->
+    <section class="timeline" id="journey">
+        <div class="container">
+            <span class="section-label scroll-fade">My Journey</span>
+            <h2 class="section-heading scroll-fade">Road to<br>Excellence</h2>
+
+            <div class="timeline__list" style="margin-top:3rem; max-width:700px;">
+                <div class="timeline__item scroll-fade-up">
+                    <div class="timeline__year">2010</div>
+                    <div class="timeline__title">Started Competitive Athletics</div>
+                    <p class="timeline__desc">Began competing in regional fitness championships, developing a rigorous approach to training and nutrition.</p>
+                </div>
+                <div class="timeline__item scroll-fade-up">
+                    <div class="timeline__year">2015</div>
+                    <div class="timeline__title">WABBA Ukraine Championship — 1st Place</div>
+                    <p class="timeline__desc">Won the Women's Fitness category at the WABBA Ukraine National Championship, marking a career breakthrough.</p>
+                </div>
+                <div class="timeline__item scroll-fade-up">
+                    <div class="timeline__year">2017</div>
+                    <div class="timeline__title">IFBB International Certification</div>
+                    <p class="timeline__desc">Earned IFBB personal training certification, gaining access to elite-level coaching frameworks and methodology.</p>
+                </div>
+                <div class="timeline__item scroll-fade-up">
+                    <div class="timeline__year">2019</div>
+                    <div class="timeline__title">Relocated to Limassol, Cyprus</div>
+                    <p class="timeline__desc">Joined the Limassol Sporting Center as head personal trainer, bringing international competition experience to local clients.</p>
+                </div>
+                <div class="timeline__item scroll-fade-up">
+                    <div class="timeline__year">2025</div>
+                    <div class="timeline__title">240+ Clients Transformed</div>
+                    <p class="timeline__desc">Over 240 satisfied clients, 400+ personalized meal programs, and a growing reputation across Cyprus and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         CTA
+         ══════════════════════════════════════ -->
+    <section class="section--alt" style="padding:80px 0; text-align:center;">
+        <div class="container">
+            <span class="section-label">Start Today</span>
+            <h2 class="section-heading">Ready to<br>Transform?</h2>
+            <p style="color:var(--text-secondary);margin-bottom:2.5rem;max-width:500px;margin-inline:auto;">
+                Your journey starts with a single session. Let's build a program around your goals.
+            </p>
+            <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                <button class="btn btn--accent js-open-modal">Book a Free Session</button>
+                <a href="services.html" class="btn btn--outline-ghost">View Services</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Shared footer injected by components.js -->
+    <div id="site-footer"></div>
+
+    <script src="components.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
